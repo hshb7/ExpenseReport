@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/receipts/*
+data/reports/*
+data/*.db
+.env
+!data/.gitkeep
+!.env.example
